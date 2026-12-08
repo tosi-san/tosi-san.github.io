@@ -21,4 +21,5 @@ RaceAssistanceをクリックするとedgeで開きます。右クリックで�
 エントリーはCSV/表（Word、メモ帳、Excel、LibreOffice、等）形式で提出してもらえればコピペで組み分けまで一括登録できます。
 
 大会記録/水中スタート大会記録、大会新記録、開始予定時間即時入力変更プリントアウト、再レース、合同レース、審判用紙即時入力変更プリントアウト、等々、即時入力変更、即時連動表示、即時プリントアウトできます。
+
 <img width="1763" height="2744" alt="レースアシスタンスRaceAssistance_Windows" src="https://github.com/user-attachments/assets/3edf2f5f-a05a-4ac6-a134-fcc4ce0fc309" />
